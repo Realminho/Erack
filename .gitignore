@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+Windows_Controller/wcs_multi_settings.json
+Windows_Monitor/monitor_settings.json
+Windows_Controller/logs/
+Windows_Monitor/logs/
+ERackUploader_Results/
+*_PRIVATE.json
+*.log
